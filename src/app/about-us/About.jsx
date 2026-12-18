@@ -221,6 +221,7 @@ export default function About() {
                                 whileHover={reduceMotion ? undefined : { y: -4 }}
                                 className={`group relative isolate overflow-hidden rounded-[5px] bg-[#e9e5df] ${stat.className}`}
                             >
+                                
                                 <Image
                                     unoptimized
                                     src={stat.image}
