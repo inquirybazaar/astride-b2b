@@ -217,6 +217,7 @@ export default function Contact() {
 
                             <div className="pointer-events-none absolute -bottom-0 -right-5 h-[220px] w-[220px] opacity-80 sm:h-[280px] sm:w-[280px]">
                                 <Image
+                                    unoptimized
                                     src="/products/Erizo-white.png"
                                     alt="ASTRIDE chair"
                                     fill

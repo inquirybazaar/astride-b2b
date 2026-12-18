@@ -261,6 +261,7 @@ function ProductsContent({ initialCategorySlug }) {
                                             >
                                                 <div className="relative aspect-[1.16] overflow-hidden bg-[#f4f3f0]">
                                                     <Image
+                                                        unoptimized
                                                         src={product.defaultImage}
                                                         alt={
                                                             product.alt ||

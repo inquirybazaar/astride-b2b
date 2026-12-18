@@ -165,6 +165,7 @@ export default function ChairHero({
           className="relative mt-[12%] h-[65vh] w-[90vw] max-w-[850px] sm:mt-[14%] sm:h-[75vh]"
         >
           <Image
+            unoptimized
             src={chairSrc}
             alt="Premium black ASTRIDE chair"
             fill

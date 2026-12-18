@@ -222,6 +222,7 @@ export default function About() {
                                 className={`group relative isolate overflow-hidden rounded-[5px] bg-[#e9e5df] ${stat.className}`}
                             >
                                 <Image
+                                    unoptimized
                                     src={stat.image}
                                     alt={stat.imageAlt}
                                     fill
@@ -274,6 +275,7 @@ export default function About() {
                         <div className="absolute -right-3 -top-3 h-full w-full rounded-tl-[100px] rounded-br-[100px] border border-[#a78c68]" />
                         <div className="relative h-[330px] overflow-hidden rounded-tl-[90px] rounded-br-[90px] bg-[#e9e4dc] sm:h-[400px]">
                             <Image
+                                unoptimized
                                 src="/9.png"
                                 alt="The thoughtful design process behind ASTRIDE seating"
                                 fill
@@ -350,6 +352,7 @@ export default function About() {
                     <Reveal reduceMotion={reduceMotion} delay={0.1} className="order-1 md:order-2">
                         <div className="relative mx-auto h-[330px] w-full max-w-[430px] overflow-hidden rounded-tr-[100px] rounded-bl-[100px] bg-[#e9e4dc] sm:h-[400px]">
                             <Image
+                                unoptimized
                                 src="/banner/1.png"
                                 alt="Astride seating in a contemporary workspace"
                                 fill
@@ -377,6 +380,7 @@ export default function About() {
                         <Reveal reduceMotion={reduceMotion}>
                             <div className="relative h-[310px] overflow-hidden rounded-tl-[90px] rounded-br-[90px] bg-[#e9e4dc] sm:h-[410px]">
                                 <Image
+                                    unoptimized
                                     src="/banner/3.png"
                                     alt="Comfortable seating designed for modern living"
                                     fill

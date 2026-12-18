@@ -214,6 +214,7 @@ export default function Product({ product }) {
                                         }`}
                                 >
                                     <Image
+                                        unoptimized
                                         src={image}
                                         alt={`${activeColor?.name ?? "Product"} thumbnail ${index + 1}`}
                                         fill

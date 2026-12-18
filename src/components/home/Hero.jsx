@@ -92,6 +92,7 @@ export default function Hero() {
                   }`}
                 >
                   <Image
+                    unoptimized
                     src={slide.image}
                     alt={`${slide.tag} - ${slide.title.replace(
                       "<br />",

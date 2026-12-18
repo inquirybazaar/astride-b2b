@@ -224,6 +224,7 @@ export default function ProductShowcase() {
                                 className="absolute inset-0 z-10"
                             >
                                 <Image
+                                    unoptimized
                                     src={activeProduct.image}
                                     alt={activeProduct.name}
                                     fill
@@ -250,6 +251,7 @@ export default function ProductShowcase() {
                                     className="absolute inset-0"
                                 >
                                     <Image
+                                        unoptimized
                                         src={activeProduct.preview}
                                         alt={`${activeProduct.name} detail`}
                                         fill
@@ -338,6 +340,7 @@ export default function ProductShowcase() {
 
                                     <div className="relative mt-auto h-[55px] w-full sm:h-[65px]">
                                         <Image
+                                            unoptimized
                                             src={product.image}
                                             alt={product.name}
                                             fill

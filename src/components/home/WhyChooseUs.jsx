@@ -131,6 +131,7 @@ export default function WhyChooseUs() {
                                 className="group relative h-full min-w-0 flex-[1.15] overflow-hidden rounded-[18px] bg-[#e5e3df] sm:rounded-[22px]"
                             >
                                 <Image
+                                    unoptimized
                                     src={active.image}
                                     alt={active.title}
                                     fill
@@ -167,6 +168,7 @@ export default function WhyChooseUs() {
                                 className="group relative h-[86%] min-w-0 flex-1 overflow-hidden rounded-[18px] bg-[#e5e3df] sm:rounded-[22px]"
                             >
                                 <Image
+                                    unoptimized
                                     src={next.image}
                                     alt={next.title}
                                     fill

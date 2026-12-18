@@ -146,6 +146,7 @@ export default function Client() {
                                     <div className="relative z-10 flex h-[95px] w-full items-center justify-center">
                                         <div className="relative h-[80px] w-full transition-transform duration-500 group-hover:scale-110">
                                             <Image
+                                                unoptimized
                                                 src={client.image}
                                                 alt={`${client.name} logo`}
                                                 fill

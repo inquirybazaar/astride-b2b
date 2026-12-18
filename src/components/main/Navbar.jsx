@@ -138,6 +138,7 @@ export default function Navbar() {
                         className="relative z-10 flex h-12 w-[110px] shrink-0 items-center md:h-20 md:w-[140px]"
                     >
                         <Image
+                            unoptimized
                             src="/logo5.png"
                             alt="Logo"
                             fill
